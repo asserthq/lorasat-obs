@@ -13,10 +13,10 @@
             "state": {
               "type": "xlsx-viewer",
               "state": {
-                "file": "hardware/i2c_addr.xlsx"
+                "file": "hardware/BKU_Pinout.xlsx"
               },
               "icon": "table-2",
-              "title": "i2c_addr"
+              "title": "BKU_Pinout"
             }
           }
         ]
@@ -202,12 +202,13 @@
   },
   "active": "c018f0be24dbd672",
   "lastOpenFiles": [
-    "hardware/BKU_Pinout.xlsx",
     "hardware/расчет обратной связи по току катушек.md",
-    "hardware/железо.canvas",
+    "hardware/BKU_Pinout.xlsx",
+    "hardware/stm32_datasheet.pdf",
     "hardware/i2c_addr.xlsx",
-    "Текстовый документ.txt",
     "calc/бюджет_данных.xlsx",
+    "hardware/железо.canvas",
+    "Текстовый документ.txt",
     "calc",
     "project",
     "soft",
