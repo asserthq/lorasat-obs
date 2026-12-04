@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "hardware/i2c_addr.md",
+                "file": "02 Архитектура/Аппаратура/i2c_addr.md",
                 "mode": "source",
                 "source": false
               },
@@ -215,8 +215,11 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "d97d00b73ddefce8",
+  "active": "44eeac19af722055",
   "lastOpenFiles": [
+    "02 Архитектура/Аппаратура",
+    "02 Архитектура/Расчёты",
+    "02 Архитектура",
     "old_knowledge_database/разное/полезное/система электропитания.md",
     "old_knowledge_database/разное/полезное/система ориентации.md",
     "old_knowledge_database/разное/полезное/проекты.md",
@@ -247,12 +250,9 @@
     "old_knowledge_database/база/OtherSat/ПО.md",
     "old_knowledge_database/база/OtherSat/soft/Stuttgart_Rust.md",
     "old_knowledge_database/база/OtherSat/soft/NASA_FPrime_cpp.md",
-    "old_knowledge_database/база/OtherSat/soft",
     "old_knowledge_database/база/OtherSat/projects/OreSat.md",
-    "old_knowledge_database/база/OtherSat/projects",
     "old_knowledge_database/база/L3_Подсистема/ТМТК.md",
     "old_knowledge_database/база/L3_Подсистема/ТМТК/TMTC_REQ.md",
-    "old_knowledge_database/база/L3_Подсистема/СЭП.md",
     "old_knowledge_database/база/drawio/ADCS_Control_System_diagram.svg",
     "old_knowledge_database/attachments/Pasted image 20260526083938.png",
     "old_knowledge_database/attachments/Pasted image 20260524214657.png",
