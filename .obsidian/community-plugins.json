@@ -4,5 +4,6 @@
   "omnisearch",
   "convert-to-markdown",
   "xlsx-viewer",
-  "obsidian-excel-to-markdown-table"
+  "obsidian-excel-to-markdown-table",
+  "obsidian-local-rest-api"
 ]
