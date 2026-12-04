@@ -4,37 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "35800c72b5dce44e",
+        "id": "6186bd4f8767b9a2",
         "type": "tabs",
         "children": [
           {
-            "id": "c018f0be24dbd672",
+            "id": "905f4a134b7631f1",
             "type": "leaf",
             "state": {
-              "type": "xlsx-viewer",
-              "state": {
-                "file": "hardware/i2c_addr.xlsx"
-              },
-              "icon": "table-2",
-              "title": "i2c_addr"
-            }
-          },
-          {
-            "id": "44eeac19af722055",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "02 Архитектура/Аппаратура/i2c_addr.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "i2c_addr"
+              "title": "Новая вкладка"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -215,44 +198,44 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "44eeac19af722055",
+  "active": "905f4a134b7631f1",
   "lastOpenFiles": [
+    "old_knowledge_database/Путеводитель по архиву.md",
+    "01 Работа/Обзоры",
+    "04 Решения/Решения проекта.md",
+    "04 Решения",
+    "03 Требования/Требования проекта.md",
+    "03 Требования",
+    "02 Архитектура/ПО/Поведение Embassy.md",
+    "02 Архитектура/ПО",
+    "02 Архитектура/Архитектура проекта.md",
+    "02 Архитектура/Концепция сервиса.md",
+    "01 Работа/Проверки MVP.md",
+    "01 Работа/План MVP.md",
+    "01 Работа",
+    "Начать здесь.md",
+    "02 Архитектура/Расчёты/бюджет_данных.xlsx",
+    "02 Архитектура/Аппаратура/i2c_addr.md",
+    "02 Архитектура/Аппаратура/i2c_addr.xlsx",
+    "02 Архитектура/Аппаратура/BKU_Pinout.xlsx",
     "02 Архитектура/Аппаратура",
     "02 Архитектура/Расчёты",
-    "02 Архитектура",
     "old_knowledge_database/разное/полезное/система электропитания.md",
     "old_knowledge_database/разное/полезное/система ориентации.md",
     "old_knowledge_database/разное/полезное/проекты.md",
     "old_knowledge_database/разное/полезное/платформа.md",
     "old_knowledge_database/разное/полезное/бортовая система.md",
-    "old_knowledge_database/разное/полезное",
     "old_knowledge_database/разное/idea/структура док.md",
-    "old_knowledge_database/разное/idea",
-    "old_knowledge_database/разное",
-    "old_knowledge_database/отчеты/3 этап/Уточнение требований к проектируемым бортовым системам.docx",
-    "old_knowledge_database/отчеты/3 этап",
-    "old_knowledge_database/отчеты",
     "old_knowledge_database/база/уровни.md",
     "old_knowledge_database/база/требования.md",
     "old_knowledge_database/база/Проект/шпаргалка.md",
     "old_knowledge_database/база/Проект/дорожная карта.md",
-    "old_knowledge_database/база/Проект",
     "old_knowledge_database/база/МИССИЯ.md",
     "old_knowledge_database/база/КПЭО.md",
     "old_knowledge_database/база/верификация.md",
     "old_knowledge_database/база/Templates/TEST_Template.md",
     "old_knowledge_database/база/Templates/T.md",
     "old_knowledge_database/база/Templates/REQ_Template__.md",
-    "old_knowledge_database/база/Templates/REQ_Template.md",
-    "old_knowledge_database/база/Templates",
-    "old_knowledge_database/база/REQ.md",
-    "old_knowledge_database/база/OtherSat/Проекты.md",
-    "old_knowledge_database/база/OtherSat/ПО.md",
-    "old_knowledge_database/база/OtherSat/soft/Stuttgart_Rust.md",
-    "old_knowledge_database/база/OtherSat/soft/NASA_FPrime_cpp.md",
-    "old_knowledge_database/база/OtherSat/projects/OreSat.md",
-    "old_knowledge_database/база/L3_Подсистема/ТМТК.md",
-    "old_knowledge_database/база/L3_Подсистема/ТМТК/TMTC_REQ.md",
     "old_knowledge_database/база/drawio/ADCS_Control_System_diagram.svg",
     "old_knowledge_database/attachments/Pasted image 20260526083938.png",
     "old_knowledge_database/attachments/Pasted image 20260524214657.png",
@@ -263,9 +246,9 @@
     "old_knowledge_database/attachments/Pasted image 20260515140803.png",
     "old_knowledge_database/attachments/Pasted image 20260504022452.png",
     "old_knowledge_database/attachments/Pasted image 20260503235922.png",
-    "hardware/железо.canvas",
-    "project/эвридей.canvas",
-    "project/эвривик.canvas",
-    "soft/функции.canvas"
+    "02 Архитектура/Аппаратура/железо.canvas",
+    "01 Работа/Обзоры/эвридей.canvas",
+    "01 Работа/Обзоры/эвривик.canvas",
+    "02 Архитектура/ПО/функции.canvas"
   ]
 }
