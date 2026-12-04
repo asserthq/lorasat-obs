@@ -1,7 +1,7 @@
 {
   "port": 27124,
   "insecurePort": 27123,
-  "enableInsecureServer": false,
+  "enableInsecureServer": true,
   "enableSignedUrls": true,
   "apiKey": "58faa1c4ad59c972541752acc3eb91b83b37455e2a5ce9d3c6eb7544af160f9e",
   "crypto": {
