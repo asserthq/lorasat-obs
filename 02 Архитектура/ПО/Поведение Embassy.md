@@ -1,5 +1,8 @@
 # Поведение Embassy
 
+> [!warning] Исторический срез b9a6208
+> Схема ниже относится к прежнему Payload и сохранена как история. Текущий Payload использует один select-цикл и Watch; актуальные деревья запуска и пути данных: [[Сборка и исполнение приложения]].
+
 Срез master b9a6208, статическая инспекция. В firmware/src/app.rs запускаются CDH, ADCS и EPS. service_radio, service_handle и flash_device удерживаются в _reserved. В firmware/src/tasks/cdh.rs CDH получает две RAM-очереди. В host-sil/src/bin/sat/main.rs запущены CDH, CSP runner и часы RDP. Тракт ПН требуется подключить в обеих точках сборки.
 
 ```mermaid
