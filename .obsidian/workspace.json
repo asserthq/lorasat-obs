@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "0b5e5cfd5af2e573",
+        "id": "935d414ac7da9154",
         "type": "tabs",
         "children": [
           {
-            "id": "1e539a43d987fc9a",
+            "id": "dca06de4b8a2bf2a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "04 Решения/СОС/ADCS-SENS-EDR-003.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "ADCS-SENS-EDR-003"
+              "title": "Новая вкладка"
             }
           }
         ]
@@ -201,8 +197,9 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "1e539a43d987fc9a",
+  "active": "dca06de4b8a2bf2a",
   "lastOpenFiles": [
+    "04 Решения/СОС/ADCS-SENS-EDR-003.md",
     "04 Решения/СОС/ADCS-SENS-EDR-002.md",
     "04 Решения/СОС/ADCS-SENS-EDR-001.md",
     "06 Источники/Аналоги/OreSat.md",
@@ -237,7 +234,6 @@
     "01 Работа/Ведение базы/структура док.md",
     "02 Архитектура/Система/система IoT.md",
     "02 Архитектура/Система/МИССИЯ.md",
-    "03 Требования/Требования проекта.md",
     "00 Входящие",
     "04 Решения/СОС",
     "05 Верификация/СОС",
