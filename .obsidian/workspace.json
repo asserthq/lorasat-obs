@@ -40,23 +40,9 @@
               "icon": "lucide-layout-dashboard",
               "title": "Без названия"
             }
-          },
-          {
-            "id": "287c7873db9aa0ac",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/sanya/Desktop/презентация ду/VERA_текст_доклада.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "VERA_текст_доклада"
-            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -236,7 +222,7 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "287c7873db9aa0ac",
+  "active": "3d060391296cd56d",
   "lastOpenFiles": [
     "file:C:/Users/sanya/AppData/Local/Temp/5d22d191-f8d6-42fe-83cb-7b49002079a8_Enisei_stage1_final.zip.9a8/README.md",
     "00 Входящие/Без названия.canvas",

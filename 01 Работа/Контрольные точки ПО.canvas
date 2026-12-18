@@ -1,0 +1,21 @@
+{
+  "nodes": [
+    {"id":"a80e8a8b00000001","type":"file","file":"05 Верификация/Срез ПО a80e8a8b.md","x":0,"y":0,"width":520,"height":260},
+    {"id":"a80e8a8b00000002","type":"text","text":"## Следующий кандидат: RDP recovery\nDRAFT до согласования API/cancellation/memory.\nОбрыв DATA/ACK, конечная ошибка, новый handshake на тех же runners. Не M03 PASS.","x":0,"y":340,"width":520,"height":200},
+    {"id":"a80e8a8b00000003","type":"text","text":"## Предложение: SFP\nБольшой bounded buffer, MTU 255, все DATA ACK.\nОтдельный PR после recovery. Без archive consume.","x":0,"y":620,"width":520,"height":180},
+    {"id":"a80e8a8b00000004","type":"text","text":"## Предложение: полный IoT SIL\nSensor batch и до 16 записей на НС.\nM02/M03: A/B/C, обрыв/повтор, согласованный consume.\nРучной sat/gs/asp. Сейчас не проверено.","x":0,"y":880,"width":520,"height":220},
+    {"id":"a80e8a8b00000005","type":"file","file":"04 Решения/Границы ПО и репозиториев.md","x":620,"y":880,"width":480,"height":300},
+    {"id":"a80e8a8b00000006","type":"text","text":"## Предложение: все минимальные сервисы\nКоманды с эффектом, поле/АКБ, отдельная служебная ТМ, safety СОС, watchdog.\nНесколько небольших PR, не один мегашаг.\nМодели и hardware результаты отдельно.","x":0,"y":1180,"width":520,"height":240},
+    {"id":"a80e8a8b00000007","type":"text","text":"## Предложение: стендовый RC\nM04–M08, flash/power cycle, оба radio, реальные измерения, watchdog.\nЧастоты/плата/допуски согласованы.\nSIL не заменяет стенд.","x":0,"y":1500,"width":520,"height":220},
+    {"id":"a80e8a8b00000008","type":"file","file":"01 Работа/Релиз ПО MVP.md","x":0,"y":1800,"width":520,"height":300}
+  ],
+  "edges": [
+    {"id":"b80e8a8b00000001","fromNode":"a80e8a8b00000001","fromSide":"bottom","toNode":"a80e8a8b00000002","toSide":"top","label":"M01 PASS; следующий шаг на выбор"},
+    {"id":"b80e8a8b00000002","fromNode":"a80e8a8b00000002","fromSide":"bottom","toNode":"a80e8a8b00000003","toSide":"top","label":"после проверки recovery"},
+    {"id":"b80e8a8b00000003","fromNode":"a80e8a8b00000003","fromSide":"bottom","toNode":"a80e8a8b00000004","toSide":"top","label":"после согласования batch/consume"},
+    {"id":"b80e8a8b00000004","fromNode":"a80e8a8b00000004","fromSide":"right","toNode":"a80e8a8b00000005","toSide":"left","label":"gate выноса НС, затем АСП; не gate релиза"},
+    {"id":"b80e8a8b00000005","fromNode":"a80e8a8b00000004","fromSide":"bottom","toNode":"a80e8a8b00000006","toSide":"top","label":"следующие независимые функциональные срезы"},
+    {"id":"b80e8a8b00000006","fromNode":"a80e8a8b00000006","fromSide":"bottom","toNode":"a80e8a8b00000007","toSide":"top","label":"требуются физические проверки"},
+    {"id":"b80e8a8b00000007","fromNode":"a80e8a8b00000007","fromSide":"bottom","toNode":"a80e8a8b00000008","toSide":"top","label":"публикация только по разрешению"}
+  ]
+}
