@@ -11,12 +11,12 @@
             "id": "e9fbb290be4ed07c",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "xlsx-viewer",
               "state": {
-                "file": "02 Архитектура/Аппаратура/stm32_datasheet.pdf"
+                "file": "02 Архитектура/Аппаратура/BKU_Pinout.xlsx"
               },
-              "icon": "lucide-file-text",
-              "title": "stm32_datasheet"
+              "icon": "table-2",
+              "title": "BKU_Pinout"
             }
           }
         ]
@@ -199,10 +199,11 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "e9fbb290be4ed07c",
+  "active": "d97d00b73ddefce8",
   "lastOpenFiles": [
-    "02 Архитектура/Аппаратура/BKU_Pinout.xlsx",
+    "02 Архитектура/Аппаратура/SCH BKU Board 2026-11-18.pdf",
     "02 Архитектура/Аппаратура/stm32_datasheet.pdf",
+    "02 Архитектура/Аппаратура/BKU_Pinout.xlsx",
     "02 Архитектура/Аппаратура/расчет обратной связи по току катушек.md",
     "02 Архитектура/Аппаратура/железо.canvas",
     "00 Входящие/Без названия.canvas",
