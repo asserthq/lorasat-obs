@@ -4,45 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "935d414ac7da9154",
+        "id": "abd1120f86cc0c14",
         "type": "tabs",
         "children": [
           {
-            "id": "dca06de4b8a2bf2a",
+            "id": "e9fbb290be4ed07c",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "pdf",
               "state": {
-                "file": "00 Входящие/Без названия.canvas",
-                "viewState": {
-                  "x": -335.8270872112123,
-                  "y": 302.74073709128777,
-                  "zoom": 0.3333333333333333
-                }
+                "file": "02 Архитектура/Аппаратура/stm32_datasheet.pdf"
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Без названия"
-            }
-          },
-          {
-            "id": "3d060391296cd56d",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "00 Входящие/Без названия.canvas",
-                "viewState": {
-                  "x": -192,
-                  "y": 90,
-                  "zoom": -0.33169905325573096
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Без названия"
+              "icon": "lucide-file-text",
+              "title": "stm32_datasheet"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -222,10 +199,14 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "3d060391296cd56d",
+  "active": "e9fbb290be4ed07c",
   "lastOpenFiles": [
-    "file:C:/Users/sanya/AppData/Local/Temp/5d22d191-f8d6-42fe-83cb-7b49002079a8_Enisei_stage1_final.zip.9a8/README.md",
+    "02 Архитектура/Аппаратура/BKU_Pinout.xlsx",
+    "02 Архитектура/Аппаратура/stm32_datasheet.pdf",
+    "02 Архитектура/Аппаратура/расчет обратной связи по току катушек.md",
+    "02 Архитектура/Аппаратура/железо.canvas",
     "00 Входящие/Без названия.canvas",
+    "file:C:/Users/sanya/AppData/Local/Temp/5d22d191-f8d6-42fe-83cb-7b49002079a8_Enisei_stage1_final.zip.9a8/README.md",
     "00 Входящие/Схема Embassy.canvas",
     "00 Входящие/Схема связи подсистем.canvas",
     "file:C:/Users/sanya/AppData/Local/Temp/febdbe37-0c64-4ba3-9809-8e2f41c23a8b_Enisei_stage1_final.zip.a8b/README.md",
@@ -247,12 +228,8 @@
     "02 Архитектура/Концепция сервиса.md",
     "02 Архитектура/Архитектура проекта.md",
     "02 Архитектура/Расчёты/System_Budget.md",
-    "02 Архитектура/Аппаратура/stm32_datasheet.pdf",
     "02 Архитектура/Аппаратура/i2c_addr.xlsx",
     "02 Архитектура/Аппаратура/i2c_addr.md",
-    "02 Архитектура/Аппаратура/BKU_Pinout.xlsx",
-    "02 Архитектура/Аппаратура/расчет обратной связи по току катушек.md",
-    "02 Архитектура/Аппаратура/железо.canvas",
     "01 Работа/План MVP.md",
     "05 Верификация/Проверки MVP.md",
     "04 Решения/Решения проекта.md",
@@ -261,7 +238,6 @@
     "05 Верификация/СОС/ADCS_Bench.md",
     "Новая папка",
     "01 Работа/Ведение базы/Навигатор по наработкам.md",
-    "01 Работа/Ведение базы/Синхронизация базы через Git.md",
     "00 Входящие",
     "04 Решения/СОС",
     "05 Верификация/СОС",
