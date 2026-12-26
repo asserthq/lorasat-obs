@@ -18,8 +18,21 @@
               "icon": "table-2",
               "title": "BKU_Pinout"
             }
+          },
+          {
+            "id": "1833420cdd559086",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "примечания к выпуску 1.16.2"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -199,7 +212,7 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "d97d00b73ddefce8",
+  "active": "1833420cdd559086",
   "lastOpenFiles": [
     "02 Архитектура/Аппаратура/SCH BKU Board 2026-11-18.pdf",
     "02 Архитектура/Аппаратура/stm32_datasheet.pdf",
